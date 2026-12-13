@@ -1,0 +1,30 @@
+# Prit Shah
+
+> Full-Stack Developer and AI Software Engineer based in Surat, Gujarat, India, with 4+ years of experience. Specializes in agentic AI workflows, LLM/agent guardrails, Model Context Protocol (MCP) integrations and OpenTelemetry-based AI observability, on top of a strong Angular / TypeScript / Node.js / NestJS foundation.
+
+Prit is open to AI engineering and full-stack roles and to collaborations. Project source code from employment is private; descriptions below are summaries.
+
+## Profiles
+- [GitHub](https://github.com/Prit-Shah): public repositories and profile README
+- [LinkedIn](https://www.linkedin.com/in/prit-shah-99b528213): work history and contact
+- Email: Shahprit8866@gmail.com
+
+## Experience
+- MEAN Stack Developer, La Net Team Software Solution Pvt. Ltd., Surat (Dec 2022 - present, hybrid)
+
+## Key projects (summaries)
+- AI-Powered Electronic Signing Platform: agentic workflows, guardrails, MCP integrations, OpenTelemetry tracing
+- Property Marketplace: Angular, NestJS, Firebase
+- Event Management System: Angular, Firebase Realtime Database and Functions, server-rendered portal
+- Advanced Vehicle Management Platform: Angular, NgRx
+- Enterprise HRMS: React, Redux, Node.js, role-based access
+- User Migration Middleware: Node.js microservice, REST ETL APIs
+
+## Skills
+- AI: Agentic AI workflows, LLM integrations, AI guardrails, MCP, OpenTelemetry, AI observability
+- Frontend: Angular, React, TypeScript, NgRx, Redux
+- Backend: Node.js, NestJS, REST, GraphQL
+- Cloud and data: GCP, AWS, Firebase, MongoDB, MySQL, PostgreSQL, Redis, Kafka, WebSockets
+
+## Education
+- MCA (2021-2023) and BCA (2018-2021), Veer Narmad South Gujarat University, Surat
